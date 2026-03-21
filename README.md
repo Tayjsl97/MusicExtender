@@ -1,5 +1,5 @@
 # StrucMusDiff
-This is the official implementation of StrucMusDiff, which is a phrase-level autoregressive music generation model based on piano roll music representations and diffusion models, capable of generating polyphonic piano music with long-term structure and controllable phrase length. <br>
+This is the official implementation of MusicExtender, which is a phrase-level autoregressive music generation model based on piano roll music representations and diffusion models, capable of generating polyphonic piano music with long-term structure and controllable phrase length. <br>
 
 <img src="img/model.png" width="700" height="300" alt="model"/><br>
 
